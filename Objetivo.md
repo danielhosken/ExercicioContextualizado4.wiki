@@ -1,0 +1,1 @@
+O objetivo dessa atividade é, a partir de algumas informações a respeito de um método de discriminação de estímulos auditivos para primatas através do condicionamento operante, criar um cenário adaptado, a fim de desenvolver habilidades para atingir os objetivos de aprendizagem da Aula 4. 
